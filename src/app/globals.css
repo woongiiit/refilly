@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --rf-bg-canvas: #E9ECE6;
+  --rf-bg-app: #F5F6F2;
+  --rf-bg-surface: #FFFFFF;
+  --rf-bg-subtle: #EEF0EC;
+  --rf-bg-muted: #E8EBE5;
+
+  --rf-border: #E3E6E0;
+  --rf-border-strong: #C5CBC6;
+  --rf-border-dashed: #A9B1AB;
+
+  --rf-text-primary: #15201B;
+  --rf-text-secondary: #4A544F;
+  --rf-text-muted: #5B6660;
+
+  --rf-brand: #1E7A50;
+  --rf-brand-deep: #17613F;
+  --rf-brand-dark: #145A3A;
+  --rf-brand-soft: #E6F2EB;
+  --rf-brand-tint: #D6EDE0;
+
+  --rf-warn: #B4470F;
+  --rf-warn-bar: #D2691E;
+  --rf-warn-deep: #9A3A0B;
+  --rf-warn-soft: #FBEDE3;
+
+  --rf-danger: #B42318;
+  --rf-danger-soft: #FDECEA;
+
+  --rf-info: #1D55A8;
+  --rf-info-deep: #1D3F73;
+  --rf-info-soft: #E8F0FB;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--rf-bg-canvas);
+  color: var(--rf-text-primary);
+  font-family: var(--font-ibm-plex-sans-kr), "IBM Plex Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom subtle scrollbars for mobile container */
+.rf-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+.rf-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.rf-scroll::-webkit-scrollbar-thumb {
+  background: rgba(91, 102, 96, 0.2);
+  border-radius: 999px;
+}

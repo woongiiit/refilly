@@ -1,0 +1,19 @@
+{
+  "name": "리필리 - 생필품 자동 구매 에이전트",
+  "short_name": "리필리",
+  "description": "생필품 소비 주기를 학습하고, 떨어지기 2~3일 전 가격 비교·대체품 추천과 함께 간편하게 재주문을 돕는 에이전트",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F6F2",
+  "theme_color": "#1E7A50",
+  "orientation": "portrait",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
